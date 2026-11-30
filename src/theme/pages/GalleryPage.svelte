@@ -385,7 +385,7 @@
   import { NoContent } from '@panomc/sdk/components/theme';
   import { fade } from 'svelte/transition';
   import { derived } from 'svelte/store';
-  import { _ as i18n } from 'svelte-i18n';
+  import { _ as i18n } from '@panomc/sdk/utils/language';
 
   // Views may not import ../../main (plugin-kit rule V1), so the plugin prefix lives here.
   const pluginId = 'pano-plugin-media-page';
